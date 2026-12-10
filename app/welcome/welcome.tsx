@@ -35,7 +35,7 @@ const TRAINEES: Trainee[] = [
   { id: 7, name: "ojochonu Egene", track: "Digital Banking", done: 6, att: 98, last: "Finished fraud awareness course", when: "Today" },
   { id: 8, name: "Olatunji Victor", track: "Compliance", done: 2, att: 65, last: "Missed Tuesday session, makeup booked", when: "3 days ago" },
   { id: 9, name: "Aghanukwu Janice chiwendu", track: "Retail Banking", done: 4, att: 92, last: "Posted capstone proposal draft", when: "Yesterday" },
-  { id: 10, name: "Soronnadi Cynthia", track: "Digital Banking", done: 5, att: 85, last: "Joined mobile banking lab", when: "2 days ago" },
+  { id: 10, name: "Soronnadi Chiamaka", track: "Digital Banking", done: 5, att: 85, last: "Joined mobile banking lab", when: "2 days ago" },
 ];
 // -----------------------------------------
 
