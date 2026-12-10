@@ -18,7 +18,6 @@
   },
   "devDependencies": {
     "@react-router/dev": "^8.5.4",
-    "@rolldown/binding-win32-x64-msvc": "^1.4.0",
     "@tailwindcss/vite": "^4.2.2",
     "@types/node": "^22",
     "@types/react": "^19.3.0",
